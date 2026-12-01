@@ -1,0 +1,62 @@
+label {
+    font-weight: bold;
+    }
+
+
+input {
+    border: 2px solid gray;
+} 
+
+#email {
+    background-color: lightblue;
+}
+
+ 
+  .verplicht {
+    border: 3px solid gray;
+}
+
+
+ fieldset label {
+    font-style: italic;
+} 
+
+
+ button, select {
+    background-color: lightgray;
+} 
+
+
+ button:hover {
+    background-color: orange;
+} 
+
+ input:focus {
+    border-color: orange;
+} 
+
+
+ input[type="text"] {
+    background-color: lightyellow;
+} 
+
+
+ input:invalid {
+    border-color: red;
+} 
+
+ input {
+    padding: 8px; 
+}
+
+ input {
+    margin-bottom: 12px;
+} 
+
+ input:checked {
+    accent-color: orange;
+}
+
+legend {
+    color: lightgray;
+}
